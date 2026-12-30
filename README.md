@@ -22,7 +22,7 @@ This is a fork of the plugin made by Nick DiMatteo https://github.com/ndimatteo/
 npm i @wiegerhofstra/sanity-plugin-vercel-deploy
 ```
 
-> **Warning** <br />This is a **Sanity Studio V3** plugin. For the V2 version, please refer to the [studio-v2 branch](https://github.com/ndimatteo/sanity-plugin-vercel-deploy/tree/studio-v2).
+> **Warning** <br />This is a **Sanity Studio v6 and v7** plugin. For the V2 version, please refer to the [studio-v2 branch](https://github.com/ndimatteo/sanity-plugin-vercel-deploy/tree/studio-v2).
 
 <br />
 
